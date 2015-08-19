@@ -9,7 +9,7 @@ Here you can see pictures of developed solution.
 ***
 ![github_10](https://cloud.githubusercontent.com/assets/7251912/9362590/9edb4c7e-46a1-11e5-97a9-2e5abc2e6fb5.JPG)
 ***
-![github_8](https://cloud.githubusercontent.com/assets/7251912/9362465/c9cd0c0c-46a0-11e5-82ad-7ea8d1aa8b3c.jpg)
-***
 ![github_12](https://cloud.githubusercontent.com/assets/7251912/9362693/57f649ac-46a2-11e5-823c-132cc0068b9a.jpg)
+***
+![github_8](https://cloud.githubusercontent.com/assets/7251912/9362465/c9cd0c0c-46a0-11e5-82ad-7ea8d1aa8b3c.jpg)
 ***
