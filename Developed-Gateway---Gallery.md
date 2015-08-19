@@ -1,6 +1,6 @@
 Here you can see pictures of developed solution.
 
-## SyMPHOnY ver 1.0
+## SyMPHOnY ver. 1.0
 
 ***
 ![github_9](https://cloud.githubusercontent.com/assets/7251912/9362491/f4100bd6-46a0-11e5-98d9-ab85d292649c.JPG)
