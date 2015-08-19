@@ -1,1 +1,0 @@
-![logo_tag](https://cloud.githubusercontent.com/assets/7251912/9366212/5162ba58-46b6-11e5-964b-8cc27f545886.jpg)
