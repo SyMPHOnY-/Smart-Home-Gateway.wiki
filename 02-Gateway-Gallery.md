@@ -8,9 +8,7 @@
 
 ***
 
-Here you can see pictures of developed solution.
-
-## SyMPHOnY ver. 1.0
+Here you can see pictures and videos of developed solution.
 
 ### Pictures
 
