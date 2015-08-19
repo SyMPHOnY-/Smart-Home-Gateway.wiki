@@ -9,3 +9,5 @@ The main goal of SyMPHOnY (Smart Multi-Purpose Home Gateway) project is to creat
 
 Proposed solution is able to run on any OpenWRT router based on ARM architecture or on any Linux based device. As the primary communication platform wireless and wired technologies like Wireless M-Bus, IEEE 802.11, Zigbee, Bluetooth, Ethernet, IMS, 3G/4G broadband, etc. are utilized.
 
+![github_3](https://cloud.githubusercontent.com/assets/7251912/9360499/d1e36e18-4696-11e5-99fd-db261ab0d958.png)
+
