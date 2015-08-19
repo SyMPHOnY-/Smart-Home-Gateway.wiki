@@ -24,3 +24,5 @@ As a development platform for SyMPHOnY, Open Source OSGi SDK and run-time contai
 * **UPnP bundle:** UPnP devices in the network connected to the SmartHome Gateway are checked periodically and the list of device capabilities is stored in database.
 * **ImageGeneration bundle:** In case that the UPnP SmartTV is detected in the network, the ImageGeneration bundle creates the slideshow for user.  
 * **DLNA bundle:** Once the slideshow is ready, the DLNA bundle sends it to the SmartTV using the DLNA. 
+
+All mentioned bundles are available for download on GitHub together with included documentation.
