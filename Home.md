@@ -28,4 +28,6 @@ As a development platform for SyMPHOnY, Open Source OSGi SDK and run-time contai
 All mentioned bundles are available for download on GitHub together with included documentation.
 
 ## Visualization
+Received data from sensors can be visualized via the Smartphone or Desktop / SmartTV. 
+
 ![github_5](https://cloud.githubusercontent.com/assets/7251912/9362051/b9c24a5e-469e-11e5-83f3-e698589f9db3.png)
