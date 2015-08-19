@@ -25,5 +25,5 @@ Here you can see pictures of developed solution.
 ***
 
 ***
-[[UPnP/DLNA introduction](http://img.youtube.com/vi/H3df6HqPu_g/0.jpg)](https://www.youtube.com/watch?v=H3df6HqPu_g)
+[[UPnP/DLNA introduction](![video_01](https://cloud.githubusercontent.com/assets/7251912/9366839/fa10da4c-46b9-11e5-902e-919b94b68a1c.png))](https://www.youtube.com/watch?v=H3df6HqPu_g)
 ***
