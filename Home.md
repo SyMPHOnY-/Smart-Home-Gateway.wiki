@@ -7,6 +7,8 @@ SyMPHOnY (Smart Multi-Purpose Home Gateway) stands for the project realized by [
 ## Motivation
 The main goal of SyMPHOnY (Smart Multi-Purpose Home Gateway) project is to create a demonstrator of smart home gateway which should merge the detection and forwarding of alarm systems’ events, local smart metering with other smart home services, sensors and actuators.
 
+![github_6](https://cloud.githubusercontent.com/assets/7251912/9362203/8b656280-469f-11e5-8710-f82a1f541777.png)
+
 Proposed solution is able to run on any OpenWRT router based on ARM architecture or on any Linux based device. As the primary communication platform wireless and wired technologies like Wireless M-Bus, IEEE 802.11, Zigbee, Bluetooth, Ethernet, IMS, 3G/4G broadband, etc. are utilized.
 
 ![github_3](https://cloud.githubusercontent.com/assets/7251912/9360499/d1e36e18-4696-11e5-99fd-db261ab0d958.png)
