@@ -1,10 +1,13 @@
-Here you can see pictures of developed solution (SyMPHOnY ver 1.0).
-***
-![github_8](https://cloud.githubusercontent.com/assets/7251912/9362465/c9cd0c0c-46a0-11e5-82ad-7ea8d1aa8b3c.jpg)
+Here you can see pictures of developed solution.
+
+## SyMPHOnY ver 1.0
+
 ***
 ![github_9](https://cloud.githubusercontent.com/assets/7251912/9362491/f4100bd6-46a0-11e5-98d9-ab85d292649c.JPG)
 ***
 ![github_11](https://cloud.githubusercontent.com/assets/7251912/9362628/e860600a-46a1-11e5-91c3-2ba488e89875.jpg)
 ***
 ![github_10](https://cloud.githubusercontent.com/assets/7251912/9362590/9edb4c7e-46a1-11e5-97a9-2e5abc2e6fb5.JPG)
+***
+![github_8](https://cloud.githubusercontent.com/assets/7251912/9362465/c9cd0c0c-46a0-11e5-82ad-7ea8d1aa8b3c.jpg)
 ***
