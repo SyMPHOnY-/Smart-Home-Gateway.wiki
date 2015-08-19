@@ -1,3 +1,4 @@
-Welcome to the Smart-Home-Gateway wiki!
+# **Welcome to the SyMPHOnY wiki!**
 
-***
+
+
