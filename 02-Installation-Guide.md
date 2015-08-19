@@ -10,16 +10,17 @@ java -jar knopflerfish_osgi_sdk_<version>.jar
 ![knopflerfish_02](https://cloud.githubusercontent.com/assets/7251912/9365727/6e84bce2-46b3-11e5-9532-8a23ca7ab8a6.png)
 ![knopflerfish_03](https://cloud.githubusercontent.com/assets/7251912/9365728/6e87763a-46b3-11e5-92f9-7bd19d2ba60a.png)
 ![knopflerfish_04](https://cloud.githubusercontent.com/assets/7251912/9365729/6e8898e4-46b3-11e5-8e5c-b93c5208185b.png)
-![knopflerfish_05](https://cloud.githubusercontent.com/assets/7251912/9365732/6e9e12dc-46b3-11e5-8ba2-877ffce917ee.png)
-![knopflerfish_06](https://cloud.githubusercontent.com/assets/7251912/9365733/6ea25bbc-46b3-11e5-8054-ddb7dcdbe4b8.png)
+![knopflerfish_05](https://cloud.githubusercontent.com/assets/7251912/9366127/d05dc5f6-46b5-11e5-8c15-49eec7bcb898.png)
+![knopflerfish_06](https://cloud.githubusercontent.com/assets/7251912/9366129/d07dea7a-46b5-11e5-830f-76a5f9e051c5.png)
 
-**3. **
+**3. Go to Knopflerfish folder.**
 ``` haxe
-class Main
-{
-  static function main()
-  {
-    trace ('hello');
-  }
-}
+cd /home/<account_name>/<...>/knopflerfish_osgi_5.2.0/osgi
 ```
+![knopflerfish_07](https://cloud.githubusercontent.com/assets/7251912/9366131/d08de592-46b5-11e5-8f41-1540775b2741.png)
+
+**3. Run the Knopflerfish framework.**
+``` haxe
+java -jar framework.jar
+```
+![knopflerfish_08](https://cloud.githubusercontent.com/assets/7251912/9366132/d0936062-46b5-11e5-8c48-c6e235169797.png)
