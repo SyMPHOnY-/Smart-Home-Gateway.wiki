@@ -12,6 +12,8 @@ Here you can see pictures of developed solution.
 
 ## SyMPHOnY ver. 1.0
 
+### Pictures
+
 ***
 ![github_9](https://cloud.githubusercontent.com/assets/7251912/9362491/f4100bd6-46a0-11e5-98d9-ab85d292649c.JPG)
 ***
@@ -24,6 +26,8 @@ Here you can see pictures of developed solution.
 ![github_8](https://cloud.githubusercontent.com/assets/7251912/9362465/c9cd0c0c-46a0-11e5-82ad-7ea8d1aa8b3c.jpg)
 ***
 
+### Videos
+
 ***
-[[UPnP/DLNA introduction](![video_01](https://cloud.githubusercontent.com/assets/7251912/9366839/fa10da4c-46b9-11e5-902e-919b94b68a1c.png))](https://www.youtube.com/watch?v=H3df6HqPu_g)
+[![UPnP/DLNA introduction](https://cloud.githubusercontent.com/assets/7251912/9366839/fa10da4c-46b9-11e5-902e-919b94b68a1c.png)](https://www.youtube.com/watch?v=H3df6HqPu_g)
 ***
