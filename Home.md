@@ -17,9 +17,9 @@ You can image SyMPHOnY as a set of [OSGi](http://www.osgi.org/Main/HomePage) (Op
 ![github_4](https://cloud.githubusercontent.com/assets/7251912/9360845/e84e184a-4698-11e5-842e-d16af5dd9cc5.png)
 
 ## Technical Description
-As a development platform for SyMPHOnY, Open Source OSGi SDK and run-time container [Knopflerfish](http://www.knopflerfish.org/) is used. Currently, we finished internal testing and published several bundles:
+As a development platform for SyMPHOnY, Open Source OSGi SDK and run-time container [Knopflerfish](http://www.knopflerfish.org/) is used. , we finished internal testing and published several bundles:
 
-* **WM-BUS bundle:** Communication with sensors/actuators via [Wireless M-BUS](http://www.st.com/st-web-ui/static/active/cn/resource/technical/document/user_manual/DM00115100.pdf) communication protocol.
-* **SIP bundle** Sending 
+* **WM-BUS bundle:** Communication with sensors/actuators via [Wireless M-BUS](http://www.st.com/st-web-ui/static/active/cn/resource/technical/document/user_manual/DM00115100.pdf) communication protocol. Bundle consists from two parts receiving data from sensors/storing data.
+* **SIP bundle** Via the SIP (Session Initiation Protocol) bundle, the data is send to the remote server.  
 * **UPnP bundle**
 * **DLNA bundle** 
