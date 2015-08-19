@@ -1,5 +1,7 @@
 # **Welcome to the SyMPHOnY wiki!**
 
+![github_2](https://cloud.githubusercontent.com/assets/7251912/9358425/45b7b8ae-468c-11e5-9e7f-5939ff43197e.png)
+
 SyMPHOnY (Smart Multi-Purpose Home Gateway) stands for the project realized by [Brno University of Technology](http://www.vutbr.cz/en/), Brno, Czech Republic and [Telekom Austria Group](http://www.telekomaustria.com/en/home), Vienna, Austria. 
 
 ## Motivation
