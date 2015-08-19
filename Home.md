@@ -27,7 +27,7 @@ As a development platform for SyMPHOnY, Open Source OSGi SDK and run-time contai
 * **ImageGeneration bundle:** In case that the UPnP SmartTV is detected in the network, the ImageGeneration bundle creates the slideshow for user.  
 * **DLNA bundle:** Once the slideshow is ready, the DLNA bundle sends it to the SmartTV using the DLNA. 
 
-All mentioned bundles are available for download on GitHub together with included documentation.
+All mentioned bundles are available for [download](https://github.com/SyMPHOnY-/Smart-Home-Gateway) on GitHub together with included documentation.
 
 ## Visualization
 Received data from sensors can be visualized via the smartphone or desktop / SmartTV. Data transmitted outside the home network is sent using the VPN connection; therefore end-user can get **secure** access to his Gateway from anywhere.
