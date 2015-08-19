@@ -30,6 +30,6 @@ As a development platform for SyMPHOnY, Open Source OSGi SDK and run-time contai
 All mentioned bundles are available for download on GitHub together with included documentation.
 
 ## Visualization
-Received data from sensors can be visualized via the smartphone or desktop / SmartTV. Data transmitted outside the home network is sent using the VPN connection; therefore end-user can get secure access to his Gateway from anywhere.
+Received data from sensors can be visualized via the smartphone or desktop / SmartTV. Data transmitted outside the home network is sent using the VPN connection; therefore end-user can get **secure** access to his Gateway from anywhere.
 
 ![github_5](https://cloud.githubusercontent.com/assets/7251912/9362051/b9c24a5e-469e-11e5-83f3-e698589f9db3.png)
