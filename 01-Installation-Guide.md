@@ -1,3 +1,13 @@
+***
+
+### Wiki structure:
+
+* [Home](https://github.com/SyMPHOnY-/Smart-Home-Gateway/wiki)
+* [**Installation Guide**](https://github.com/SyMPHOnY-/Smart-Home-Gateway/wiki/01-Installation-Guide)
+* [Gateway Gallery](https://github.com/SyMPHOnY-/Smart-Home-Gateway/wiki/02-Gateway-Gallery)
+
+***
+
 **1. Download the latest Knopflerfish OSGi framework (*.jar).**
 ``` haxe
 http://www.knopflerfish.org/releases/5.2.0/
