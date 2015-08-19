@@ -12,4 +12,6 @@ Proposed solution is able to run on any OpenWRT router based on ARM architecture
 ![github_3](https://cloud.githubusercontent.com/assets/7251912/9360499/d1e36e18-4696-11e5-99fd-db261ab0d958.png)
 
 ## General Structure
-You can image SyMPHOnY as a set of [OSGi](http://www.osgi.org/Main/HomePage) (Open Services Gateway initiative) bundles. Each bundle adds specific functionality/feature into the system.
+You can image SyMPHOnY as a set of [OSGi](http://www.osgi.org/Main/HomePage) (Open Services Gateway initiative) bundles. Each bundle adds specific functionality/feature into the system. 
+
+![github_4](https://cloud.githubusercontent.com/assets/7251912/9360845/e84e184a-4698-11e5-842e-d16af5dd9cc5.png)
