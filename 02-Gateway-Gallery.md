@@ -1,3 +1,13 @@
+***
+
+### Wiki structure:
+
+* [Home](https://github.com/SyMPHOnY-/Smart-Home-Gateway/wiki)
+* [Installation Guide](https://github.com/SyMPHOnY-/Smart-Home-Gateway/wiki/01-Installation-Guide)
+* [**Gateway Gallery**](https://github.com/SyMPHOnY-/Smart-Home-Gateway/wiki/02-Gateway-Gallery)
+
+***
+
 Here you can see pictures of developed solution.
 
 ## SyMPHOnY ver. 1.0
