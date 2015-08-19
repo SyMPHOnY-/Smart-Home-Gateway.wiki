@@ -4,6 +4,12 @@
 
 SyMPHOnY (Smart Multi-Purpose Home Gateway) stands for the project realized by [Brno University of Technology](http://www.vutbr.cz/en/), Brno, Czech Republic and [Telekom Austria Group](http://www.telekomaustria.com/en/home), Vienna, Austria. 
 
+### Wiki structure:
+
+* [Home](https://github.com/SyMPHOnY-/Smart-Home-Gateway/wiki)
+* [Installation Guide](https://github.com/SyMPHOnY-/Smart-Home-Gateway/wiki/01-Installation-Guide)
+* [Gateway Gallery](https://github.com/SyMPHOnY-/Smart-Home-Gateway/wiki/02-Gateway-Gallery)
+
 ## Motivation
 The main goal of SyMPHOnY (Smart Multi-Purpose Home Gateway) project is to create a demonstrator of smart home gateway which should merge the detection and forwarding of alarm systems’ events, local smart metering with other smart home services, sensors and actuators.
 
