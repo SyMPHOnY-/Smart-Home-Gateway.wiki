@@ -33,7 +33,7 @@ As a development platform for SyMPHOnY, Open Source OSGi SDK and run-time contai
 
 * **CORE bundle:** The heart of the SyMPHOnY project. Core bundle allows running external applications (MiniDLNA Server, the Virtual OS (chroot environmnet), VPN server and NTP Client) and other bundles created within the project on the gateway (IP router). Core bundle contains logic that ensures the operation of the entire project with the use of the methods and events of other bundles.
 
-# Bundle Manifest
+### Bundle Manifest
 ``` haxe
 Manifest-Version: 1.0
 Bundle-Version: 0.9.5
@@ -88,9 +88,18 @@ Transmitted data in the SIP message body is sent in JSON (JavaScript Object Nota
 ```
  
 * **UPnP bundle:** UPnP devices in the network connected to the SmartHome Gateway are checked periodically and the list of device capabilities is stored in database.
-* **ImageGeneration bundle:** In case that the UPnP SmartTV is detected in the network, the ImageGeneration bundle creates the slideshow for user.  
-* **DLNA bundle:** Once the slideshow is ready, the DLNA bundle sends it to the SmartTV using the DLNA. 
 
+### Bundle Manifest
+``` haxe
+```
+* **ImageGeneration bundle:** In case that the UPnP SmartTV is detected in the network, the ImageGeneration bundle creates the slideshow for user.  
+### Bundle Manifest
+``` haxe
+```
+* **DLNA bundle:** Once the slideshow is ready, the DLNA bundle sends it to the SmartTV using the DLNA. 
+### Bundle Manifest
+``` haxe
+```
 All mentioned bundles are available for [download](https://github.com/SyMPHOnY-/Smart-Home-Gateway) on GitHub together with included documentation. You can download source codes and modify them or you can use (download) prepared bundles in *.jar format.
 
 ## Visualization
