@@ -43,6 +43,22 @@ Bundle-ManifestVersion: 2
 Bundle-SymbolicName: Core
 Import-Package: org.osgi.framework, org.osgi.service.event, org.knopflerfish.service.log, cz.vutbr.wislab.symphony.sqlite, cz.vutbr.wislab.symphony.sip.util, cz.vutbr.wislab.symphony.upnp.util, org.json.simple,  cz.vutbr.wislab.symphony.TVScreenGenerator.util, cz.vutbr.wislab.symphony.dlna.util
 ```
+
+* **SQLite bundle:** Allows store obtained data to database which is located at local storage. As a database system is used SQLite (designed for embedded devices with low performance and small storage capacity). SQLite use only one file to store all data and do not need any special services to working. For proper functionality SQLite bundle requires SQLite JDBC Driver. 
+
+`Bundle Manifest`
+``` haxe
+Manifest-Version: 1.0
+Bundle-Version: 0.9.0
+Bundle-Name: SQLite
+Bundle-ManifestVersion: 2
+Bundle-Description: SQLite Database for Symphony
+Bundle-SymbolicName: SQLite
+Import-Package: org.osgi.framework, org.sqlite
+Bundle-Activator: cz.vutbr.wislab.symphony.sqlite.util.Activator
+Export-Package: cz.vutbr.wislab.symphony.sqlite
+```
+
 * **WM-BUS bundle:** Communication with sensors/actuators via [Wireless M-BUS](http://www.st.com/st-web-ui/static/active/cn/resource/technical/document/user_manual/DM00115100.pdf) communication protocol. WM-BUS represents emerging M2M (Machine-To-Machine) communication standard which has been recently proposed by the OMS (Open Metering System) for metering scenarios. In comparison with ZigBee, the wireless M-BUS transceivers require low energy due to a low overhead protocol, optimized communication modes and long range sub-GHz transmission bands Bundle consists from two parts receiving data from sensors/storing data.
 * **SIP bundle:** Via the SIP (Session Initiation Protocol) bundle, the data is send to the remote server. We use the JAIN SIP and based on this stack, the bundle is capable to send SIP Register and SIP Message request. On the receiving side, the SIP response 200OK, 401 Unauthorized and 407 Proxy Authentication are implemented. Because of possibility to use the SIP Bundle behind NAT, the registration process is repeated every 20 seconds.
 
