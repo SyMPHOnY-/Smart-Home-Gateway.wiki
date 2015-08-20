@@ -1,4 +1,4 @@
-### Wiki structure:
+### Wiki Structure:
 
 * [Home](https://github.com/SyMPHOnY-/Smart-Home-Gateway/wiki)
 * [Installation Guide](https://github.com/SyMPHOnY-/Smart-Home-Gateway/wiki/01-Installation-Guide)
