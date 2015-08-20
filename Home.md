@@ -33,7 +33,7 @@ As a development platform for SyMPHOnY, Open Source OSGi SDK and run-time contai
 
 * **CORE bundle:** The heart of the SyMPHOnY project. Core bundle allows running external applications (MiniDLNA Server, the Virtual OS (chroot environmnet), VPN server and NTP Client) and other bundles created within the project on the gateway (IP router). Core bundle contains logic that ensures the operation of the entire project with the use of the methods and events of other bundles.
 
-### Bundle Manifest
+# Bundle Manifest
 ``` haxe
 Manifest-Version: 1.0
 Bundle-Version: 0.9.5
