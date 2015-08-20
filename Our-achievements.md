@@ -1,3 +1,12 @@
+### Wiki structure:
+
+* [Home](https://github.com/SyMPHOnY-/Smart-Home-Gateway/wiki)
+* [Installation Guide](https://github.com/SyMPHOnY-/Smart-Home-Gateway/wiki/01-Installation-Guide)
+* [Gateway Gallery](https://github.com/SyMPHOnY-/Smart-Home-Gateway/wiki/02-Gateway-Gallery)
+* [**Our achievements**](https://github.com/SyMPHOnY-/Smart-Home-Gateway/wiki/Our-achievements)
+
+***
+
 # Our work at Mobile World Congress 2015, Barcelona!
 
 [![Our work at Mobile World Congress 2015, Barcelona.](https://cloud.githubusercontent.com/assets/5064969/9382111/f7f451ce-473d-11e5-8bb6-c627220d2569.png)](https://www.youtube.com/watch?v=qYfWYdfEAcg&feature=player_embedded)
