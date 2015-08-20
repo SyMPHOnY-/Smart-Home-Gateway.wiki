@@ -1,3 +1,9 @@
+# Our work at Mobile World Congress 2015, Barcelona!
+
+[![Our work at Mobile World Congress 2015, Barcelona.](https://cloud.githubusercontent.com/assets/5064969/9382111/f7f451ce-473d-11e5-8bb6-c627220d2569.png)](https://www.youtube.com/watch?v=qYfWYdfEAcg&feature=player_embedded)
+
+# Publications (Conference papers, Journals)
+
 ## 2014
 * MASEK, P.; HOSEK, J.; KOVAC, D.; KROPFL, F. M2M Gateway: The Centrepiece of Future Home. In 2014 6th International Congress on Ultra Modern Telecommunications and Control Systems and Workshops (ICUMT). St. Petersburg, Russia: 2014. s. 286-293. ISBN: 978-1-4799-5290- 8.
 
