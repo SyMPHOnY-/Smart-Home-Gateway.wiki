@@ -26,6 +26,8 @@ Here you can see pictures and videos of developed solution.
 ***
 ![pillar](https://cloud.githubusercontent.com/assets/5064969/9383074/6528afa8-4746-11e5-8d71-216edc3d3079.jpg)
 ***
+![github_14](https://cloud.githubusercontent.com/assets/5064969/9384326/1900da06-4750-11e5-8b42-55c10c9fc63d.JPG)
+***
 
 ### Videos
 
