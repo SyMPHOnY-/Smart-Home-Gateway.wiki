@@ -87,10 +87,21 @@ Transmitted data in the SIP message body is sent in JSON (JavaScript Object Nota
 }
 ```
  
-* **UPnP bundle:** UPnP devices in the network connected to the SmartHome Gateway are checked periodically and the list of device capabilities is stored in database.
+* **UPnP bundle:** The UPnP Discovery Bundle allows to discover and search for UPnP compatible devices within the network. The core of the bundle consists of the Cling UPnP Java library (v2.0.1), an UPnP compatible Java stack. The bundle offers methods for searching the network, reporting device events and browsing the bundle registry.
 
 `Bundle Manifest`
 ``` haxe
+Manifest-Version: 1.0
+Export-Package: cz.vutbr.wislab.symphony.upnp.util
+Bundle-ClassPath: ., refLib/cling-core-2.0.1.jar, refLib/event_all-4.0.1.jar, refLib/event_api-4.0.1.jar, refLib/http-2.2.1.jar, refLib/javax.servlet-api-3.1.0.jar, refLib/javax.xml-1.3.4.jar, refLib/org-apache-commons-logging.jar, refLib/org.apache.httpcomponents.httpclient_4.4.jar, refLib/org.apache.httpcomponents.httpcore_4.4.1.jar, 
+refLib/seamless-http-1.1.0.jar, refLib/seamless-util-1.1.0.jar, refLib/seamless-xml-1.1.0.jar, refLib/xercesImpl-2.8.0.jar
+Bundle-Version: 0.9.0
+Bundle-Name: UpnpDiscoveryBundle
+Bundle-ManifestVersion: 2
+Bundle-Activator: cz.vutbr.wislab.symphony.upnp.util.Activator
+Bundle-SymbolicName: UpnpDiscoveryBundle
+Import-Package: org.osgi.framework, org.xml.sax, org.w3c.dom, javax.net.ssl, org.osgi.service.event
+
 ```
 * **ImageGeneration bundle:** In case that the UPnP SmartTV is detected in the network, the ImageGeneration bundle creates the slideshow for user. Bundle enables generating of five full-HD images that carry information about temperature, humidity, water consumption, etc. These images have aspect ratio 16:9 and are suitable for sending to SmartTV with full-HD resolution or less. The bundle implements method for reading, modifying and saving images.
 
@@ -106,9 +117,21 @@ Bundle-SymbolicName: TVScreenGenerator
 Export-Package: cz.vutbr.wislab.symphony.TVScreenGenerator.util
 
 ```
-* **DLNA bundle:** Once the slideshow is ready, the DLNA bundle sends it to the SmartTV using the DLNA. 
+* **DLNA bundle:** The DLNA Push Bundle allows to push a multimedia content such as picture or video to a MediaRenderer type device. Similarly to the UPnP Discovery Bundle, the core of the bundle is the Cling UPnP Java library (v2.0.1). The bundle offers methods for pushing a single picture or for playing a defined slideshow of pictures.
+
 `Bundle Manifest`
 ``` haxe
+Manifest-Version: 1.0
+Bundle-ClassPath: ., refLib/cling-core-2.0.1.jar, refLib/http-2.2.1.jar, refLib/javax.servlet-api-3.1.0.jar, refLib/javax.xml-1.3.4.jar, refLib/org-apache-commons-logging.jar, refLib/org.apache.httpcomponents.httpclient_4.4.jar, refLib/org.apache.httpcomponents.httpcore_4.4.1.
+ jar, refLib/seamless-http-1.1.0.jar, refLib/seamless-util-1.1.0.jar, refLib/seamless-xml-1.1.0.jar, refLib/xercesImpl-2.8.0.jar
+Bundle-Version: 0.9.0
+Bundle-Name: DLNAPushBundle
+Bundle-ManifestVersion: 2
+Import-Package: org.osgi.framework, org.xml.sax, org.w3c.dom, javax.net.ssl
+Bundle-SymbolicName: DLNAPushBundle
+Bundle-Activator: cz.vutbr.wislab.symphony.dlna.util.Activator
+Export-Package: cz.vutbr.wislab.symphony.dlna.util
+
 ```
 All mentioned bundles are available for [download](https://github.com/SyMPHOnY-/Smart-Home-Gateway) on GitHub together with included documentation. You can download source codes and modify them or you can use (download) prepared bundles in *.jar format.
 
