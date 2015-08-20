@@ -36,7 +36,30 @@ As a development platform for SyMPHOnY, Open Source OSGi SDK and run-time contai
 
 Transmitted data in the SIP message body is sent in JSON (JavaScript Object Notation) format. Example of JSON structure for measured electricity data:
 
-
+``` haxe
+{
+  "System_Current_Time": "2015-07-22T07:02:00+01:00",
+  "Device_Type": "Electricity_Consumption",
+  "Device_Serial_Number": 12679344,
+  "Device_Location": {
+    "Latitude": 49.48,
+    "Longitude": 17.19,
+    "Level": 5
+  },
+  "Values": [
+    {
+      "Description": "Tariff1",
+      "Units": "kWh",
+      "Value": "46.5"
+    },
+    {
+      "Description": "Tariff2",
+      "Units": "kWh",
+      "Value": "6.5"
+    }
+  ]
+}
+```
  
 * **UPnP bundle:** UPnP devices in the network connected to the SmartHome Gateway are checked periodically and the list of device capabilities is stored in database.
 * **ImageGeneration bundle:** In case that the UPnP SmartTV is detected in the network, the ImageGeneration bundle creates the slideshow for user.  
