@@ -13,6 +13,14 @@
 
 # Publications (Conference papers, Journals)
 
+## 2015
+Approved papers (**waiting for publishing**):
+* Performance Analysis of the OSGi-based IoT Frameworks on Restricted Devices as Enablers for Connected-Home 
+
+In review
+* Performance Analysis of Wireless M-BUS Technology in Realistic Indoor Environment as Enabler for Home Automation
+
+
 ## 2014
 * MASEK, P.; HOSEK, J.; KOVAC, D.; KROPFL, F. M2M Gateway: The Centrepiece of Future Home. In 2014 6th International Congress on Ultra Modern Telecommunications and Control Systems and Workshops (ICUMT). St. Petersburg, Russia: 2014. s. 286-293. ISBN: 978-1-4799-5290- 8.
 
