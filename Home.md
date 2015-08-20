@@ -169,5 +169,5 @@ Received data from sensors can be visualized via the smartphone or desktop / Sma
 ### Smartphone / Web
 ![github_5](https://cloud.githubusercontent.com/assets/7251912/9362051/b9c24a5e-469e-11e5-83f3-e698589f9db3.png)
 
-### SmartTV
+### SmartTV (DLNA / UPnP Devices)
 ![github_13](https://cloud.githubusercontent.com/assets/5064969/9380331/e8076b88-472f-11e5-8275-a0356d2e5611.jpg)
