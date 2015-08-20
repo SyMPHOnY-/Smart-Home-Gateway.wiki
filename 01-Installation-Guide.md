@@ -37,3 +37,9 @@ java -jar framework.jar
 ![knopflerfish_08](https://cloud.githubusercontent.com/assets/7251912/9366132/d0936062-46b5-11e5-8c48-c6e235169797.png)
 
 **4. Load prepared SyMPHOnY bundles.**
+
+![knopflerfish_09](https://cloud.githubusercontent.com/assets/5064969/9383691/3f3247be-474b-11e5-859c-41e406d10b30.png)
+
+![knopflerfish_10](https://cloud.githubusercontent.com/assets/5064969/9383692/3f38f76c-474b-11e5-8859-dd9af6136b0c.png)
+
+![knopflerfish_11](https://cloud.githubusercontent.com/assets/5064969/9383693/3f4dff86-474b-11e5-9ef5-f0ac6577109c.png)
