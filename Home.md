@@ -33,6 +33,11 @@ As a development platform for SyMPHOnY, Open Source OSGi SDK and run-time contai
 
 * **WM-BUS bundle:** Communication with sensors/actuators via [Wireless M-BUS](http://www.st.com/st-web-ui/static/active/cn/resource/technical/document/user_manual/DM00115100.pdf) communication protocol. WM-BUS represents emerging M2M (Machine-To-Machine) communication standard which has been recently proposed by the OMS (Open Metering System) for metering scenarios. In comparison with ZigBee, the wireless M-BUS transceivers require low energy due to a low overhead protocol, optimized communication modes and long range sub-GHz transmission bands Bundle consists from two parts receiving data from sensors/storing data.
 * **SIP bundle:** Via the SIP (Session Initiation Protocol) bundle, the data is send to the remote server. We use the JAIN SIP and based on this stack, the bundle is capable to send SIP Register and SIP Message request. On the receiving side, the SIP response 200OK, 401 Unauthorized and 407 Proxy Authentication are implemented.
+
+Transmitted data in the SIP message body is sent in JSON (JavaScript Object Notation) format. Example of JSON structure for measured electricity data:
+
+
+ 
 * **UPnP bundle:** UPnP devices in the network connected to the SmartHome Gateway are checked periodically and the list of device capabilities is stored in database.
 * **ImageGeneration bundle:** In case that the UPnP SmartTV is detected in the network, the ImageGeneration bundle creates the slideshow for user.  
 * **DLNA bundle:** Once the slideshow is ready, the DLNA bundle sends it to the SmartTV using the DLNA. 
