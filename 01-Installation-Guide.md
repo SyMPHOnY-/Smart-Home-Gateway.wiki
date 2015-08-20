@@ -35,3 +35,5 @@ cd /home/<account_name>/<...>/knopflerfish_osgi_5.2.0/osgi
 java -jar framework.jar
 ```
 ![knopflerfish_08](https://cloud.githubusercontent.com/assets/7251912/9366132/d0936062-46b5-11e5-8c48-c6e235169797.png)
+
+**4. Load prepared SyMPHOnY bundles.**
