@@ -32,8 +32,33 @@ You can image SyMPHOnY as a set of [OSGi](http://www.osgi.org/Main/HomePage) (Op
 As a development platform for SyMPHOnY, Open Source OSGi SDK and run-time container [Knopflerfish](http://www.knopflerfish.org/) is used. The first version of the SyMPHOnY consists from:
 
 * **CORE bundle:** The heart of the SyMPHOnY project. Core bundle allows running external applications (MiniDLNA Server, the Virtual OS (chroot environmnet), VPN server and NTP Client) and other bundles created within the project on the gateway (IP router). Core bundle contains logic that ensures the operation of the entire project with the use of the methods and events of other bundles.
+
+### Bundle Manifest
+``` haxe
+Manifest-Version: 1.0
+Bundle-Version: 0.9.5
+Bundle-Name: Core
+Bundle-Activator: Core.Activator
+Bundle-ManifestVersion: 2
+Bundle-SymbolicName: Core
+Import-Package: org.osgi.framework, org.osgi.service.event, org.knopflerfish.service.log, cz.vutbr.wislab.symphony.sqlite, cz.vutbr.wislab.symphony.sip.util, cz.vutbr.wislab.symphony.upnp.util, org.json.simple,  cz.vutbr.wislab.symphony.TVScreenGenerator.util, cz.vutbr.wislab.symphony.dlna.util
+```
 * **WM-BUS bundle:** Communication with sensors/actuators via [Wireless M-BUS](http://www.st.com/st-web-ui/static/active/cn/resource/technical/document/user_manual/DM00115100.pdf) communication protocol. WM-BUS represents emerging M2M (Machine-To-Machine) communication standard which has been recently proposed by the OMS (Open Metering System) for metering scenarios. In comparison with ZigBee, the wireless M-BUS transceivers require low energy due to a low overhead protocol, optimized communication modes and long range sub-GHz transmission bands Bundle consists from two parts receiving data from sensors/storing data.
-* **SIP bundle:** Via the SIP (Session Initiation Protocol) bundle, the data is send to the remote server. We use the JAIN SIP and based on this stack, the bundle is capable to send SIP Register and SIP Message request. On the receiving side, the SIP response 200OK, 401 Unauthorized and 407 Proxy Authentication are implemented.
+* **SIP bundle:** Via the SIP (Session Initiation Protocol) bundle, the data is send to the remote server. We use the JAIN SIP and based on this stack, the bundle is capable to send SIP Register and SIP Message request. On the receiving side, the SIP response 200OK, 401 Unauthorized and 407 Proxy Authentication are implemented. Because of possibility to use the SIP Bundle behind NAT, the registration process is repeated every 20 seconds.
+
+### Bundle Manifest
+``` haxe
+Manifest-Version: 1.0
+Export-Package: cz.vutbr.wislab.symphony.sip.util
+Bundle-ClassPath: ., lib/log4j-1.2.8.jar, lib/jain-sip-sdp-1.2.2356.jar, lib/event_all-4.0.1.jar, lib/event_api-4.0.1.jar
+Bundle-Version: 0.9.6
+Bundle-Name: SipClient
+Bundle-ManifestVersion: 2
+Bundle-Activator: cz.vutbr.wislab.symphony.sip.util.Activator
+Import-Package: org.osgi.framework, javax.net.ssl, org.osgi.service.event
+Bundle-SymbolicName: SipClientv1
+
+```
 
 Transmitted data in the SIP message body is sent in JSON (JavaScript Object Notation) format. Example of JSON structure for measured electricity data:
 
