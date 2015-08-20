@@ -24,7 +24,7 @@ Here you can see pictures and videos of developed solution.
 ***
 ![github_8](https://cloud.githubusercontent.com/assets/7251912/9362465/c9cd0c0c-46a0-11e5-82ad-7ea8d1aa8b3c.jpg)
 ***
-![pillar](https://cloud.githubusercontent.com/assets/5064969/9383053/2c100af4-4746-11e5-8962-79700c9c6f3c.JPG)
+![pillar](https://cloud.githubusercontent.com/assets/5064969/9383074/6528afa8-4746-11e5-8d71-216edc3d3079.jpg)
 ***
 
 ### Videos
