@@ -1,1 +1,1 @@
-![github_logo](https://cloud.githubusercontent.com/assets/5064969/9381819/38ef7800-473b-11e5-9b9c-fe6933fdb3ad.png)
+![github_logo](https://cloud.githubusercontent.com/assets/5064969/9382784/febe01e8-4743-11e5-85b5-6a148a787fd9.png)
