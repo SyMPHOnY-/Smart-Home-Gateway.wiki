@@ -6,7 +6,7 @@ SyMPHOnY (Smart Multi-Purpose Home Gateway) stands for the project realized by [
 
 ***
 
-### Wiki structure:
+### Wiki Structure:
 
 * [**Home**](https://github.com/SyMPHOnY-/Smart-Home-Gateway/wiki)
 * [Installation Guide](https://github.com/SyMPHOnY-/Smart-Home-Gateway/wiki/01-Installation-Guide)
