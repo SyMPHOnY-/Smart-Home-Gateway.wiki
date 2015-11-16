@@ -185,74 +185,84 @@ package vutbr;
 option java_package = "cz.feec.vutbr";
 option java_outer_classname = "DataStructure";
 
-message FullJSONPacket {
-optional System system = 1;
-required Device device = 2;
-}
+message FullJSONPacket 
+	{
+		optional System system = 1;
+		required Device device = 2;
+	}
 
-message System {
-optional string type = 1;
-optional Location location = 2;
-optional SystemData data = 3;
-}
+message System 
+	{
+		optional string type = 1;
+		optional Location location = 2;
+		optional SystemData data = 3;
+	}
 
-message Device {
-required string type = 1;
-optional string objectCodeVersion = 2;
-repeated Id id = 3;
-required string timestamp = 4;
-repeated DeviceData data = 5;
-}
+message Device 
+	{
+		required string type = 1;
+		optional string objectCodeVersion = 2;
+		repeated Id id = 3;
+		required string timestamp = 4;
+		repeated DeviceData data = 5;
+	}
 
-message Location {
-required string info = 1;
-required string format = 2;
-required string latitude = 3;
-required string longitude = 4;
-}
+message Location 
+	{
+		required string info = 1;
+		required string format = 2;
+		required string latitude = 3;
+		required string longitude = 4;
+	}
 
-message SystemData {
-required string name = 1;
-required string value = 2;
-optional string info = 3;
-enum Method {
-null = 0;
-ok = 1;
-notAllowed = 2;
-error = 3;
-unknown = 4;
-}
-optional Method method = 4;
-}
+message SystemData 
+	{
+		required string name = 1;
+		required string value = 2;
+		optional string info = 3;
+		enum Method 
+			{
+				null = 0;
+				ok = 1;
+				notAllowed = 2;
+				error = 3;
+				unknown = 4;
+	}
+		optional Method method = 4;
+	}
 
-message Id {
-required string name = 1;
-required string value = 2;
-optional string objectCode = 3;
-}
+message Id 
+	{
+		required string name = 1;
+		required string value = 2;
+		optional string objectCode = 3;
+	}
 
-message DeviceData{
-required string name = 1;
-required string value = 2;
-required string units = 3;
-optional string objectCode = 4;
-optional string info = 5;
-enum Method {
-null = 0;
-get = 1;
-set = 2;
-response = 3;
-}
-optional Method method = 6;
-enum ResponseResult {
-null = 0;
-ok = 1;
-notAllowed = 2;
-error = 3;
-unknown = 4;
-}
-optional ResponseResult responseResult = 7;
-}
+message DeviceData
+	{
+		required string name = 1;
+		required string value = 2;
+		required string units = 3;
+		optional string objectCode = 4;
+		optional string info = 5;
+		enum Method 
+			{
+				null = 0;
+				get = 1;
+				set = 2;
+				response = 3;
+			}
+		optional Method method = 6;
+		enum ResponseResult 
+			{
+				null = 0;
+				ok = 1;
+				notAllowed = 2;
+				error = 3;
+				unknown = 4;
+			}
+		optional ResponseResult responseResult = 7;
+	}
 ```
  
 * **UPnP bundle:** The UPnP Discovery Bundle allows to discover and search for UPnP compatible devices within the network. The core of the bundle consists of the Cling UPnP Java library (v2.0.1), an UPnP compatible Java stack. The bundle offers methods for searching the network, reporting device events and browsing the bundle registry.
