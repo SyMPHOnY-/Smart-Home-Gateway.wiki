@@ -92,27 +92,88 @@ Bundle-SymbolicName: SipClientv1
 Transmitted data in the SIP message body is sent in JSON (JavaScript Object Notation) format. Example of JSON structure for measured electricity data:
 
 ``` haxe
+
 {
-  "System_Current_Time": "2015-07-22T07:02:00+01:00",
-  "Device_Type": "Electricity_Consumption",
-  "Device_Serial_Number": 12679344,
-  "Device_Location": {
-    "Latitude": 49.48,
-    "Longitude": 17.19,
-    "Level": 5
-  },
-  "Values": [
-    {
-      "Description": "Tariff1",
-      "Units": "kWh",
-      "Value": "46.5"
+    "system": {
+        "type": "SH-GW",
+        "location": {
+            "info": "Main building, 5th floor",
+            "format": "DD",
+            "latitude": "47.29716073357847",
+            "longitude": "16.217365264892578"
+        },
+        "data": [
+            {
+                "name": "Current Time",
+                "value": "2015-10-15T15:32:56+01:00"
+            },
+            {
+                "name": "Status",
+                "value": "ZigBee interface not working"
+            }
+        ]
     },
-    {
-      "Description": "Tariff2",
-      "Units": "kWh",
-      "Value": "6.5"
+    "device": {
+        "type": "Smart Meter",
+        "objectCodeVersion": "ObisV2.9",
+        "id": [
+            {
+                "name": "Serial Number",
+                "value": "013146520004-1",
+                "objectCode": "0-0:96.1.0"
+            },
+            {
+                "name": "Device address",
+                "value": "24400107",
+                "objectCode": "0-0:96.1.1"
+            },
+            {
+                "name": "Metering Point ID",
+                "value": "TAG000000000000000000000000000001",
+                "objectCode": "0-0:96.1.10"
+            }
+        ],
+        "timestamp": "2015-10-15T15:32:56+01:00",
+        "data": [
+            {
+                "name": "Meter reading total (A+)",
+                "value": "1246.5",
+                "units": "kWh",
+                "info": "Below 24h average",
+                "objectCode": "1-0: 1.8.0"
+            },
+            {
+                "name": "Load profile 15' total (A+)",
+                "value": "1.2",
+                "units": "kWh",
+                "objectCode": "1-0: 1.29.0"
+            },
+            {
+                "name": "Positive active instantaneous power (P+)",
+                "value": "2.8",
+                "units": "kW",
+                "objectCode": "1-0: 1.7.0"
+            },
+            {
+                "name": "Meter reading total (A-)",
+                "value": "246.5",
+                "units": "kWh",
+                "objectCode": "1-0: 2.8.0"
+            },
+            {
+                "name": "Load profile 15' total (A-)",
+                "value": "0.8",
+                "units": "kWh",
+                "objectCode": "1-0: 2.29.0"
+            },
+            {
+                "name": "Negative active instantaneous power (P-)",
+                "value": "1.6",
+                "units": "kW",
+                "objectCode": "1-0: 2.7.0"
+            }
+        ]
     }
-  ]
 }
 ```
  
