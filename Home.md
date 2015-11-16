@@ -177,7 +177,7 @@ Transmitted data in the SIP message body is sent in JSON (JavaScript Object Nota
 }
 ```
 
-We have also implemented the secondary data structure using the ([Protocol Buffers](http://bit.ly/1mISy49)):
+We have also implemented the secondary data structure using the [Protocol Buffers](http://bit.ly/1mISy49):
 
 ```
 syntax = "proto2";
