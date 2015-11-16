@@ -179,6 +179,7 @@ Transmitted data in the SIP message body is sent in JSON (JavaScript Object Nota
 
 We have also implemented the secondary data structure using the ([Protocol Buffers](http://bit.ly/1mISy49)):
 
+```
 syntax = "proto2";
 package vutbr;
 option java_package = "cz.feec.vutbr";
@@ -252,6 +253,7 @@ unknown = 4;
 }
 optional ResponseResult responseResult = 7;
 }
+```
  
 * **UPnP bundle:** The UPnP Discovery Bundle allows to discover and search for UPnP compatible devices within the network. The core of the bundle consists of the Cling UPnP Java library (v2.0.1), an UPnP compatible Java stack. The bundle offers methods for searching the network, reporting device events and browsing the bundle registry.
 
