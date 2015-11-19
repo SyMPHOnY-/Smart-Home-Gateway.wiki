@@ -140,37 +140,37 @@ Transmitted data in the SIP message body is sent in JSON (JavaScript Object Nota
                 "value": "1246.5",
                 "units": "kWh",
                 "info": "Below 24h average",
-                "objectCode": "1-0: 1.8.0"
+                "objectCode": "1-0:1.8.0"
             },
             {
                 "name": "Load profile 15' total (A+)",
                 "value": "1.2",
                 "units": "kWh",
-                "objectCode": "1-0: 1.29.0"
+                "objectCode": "1-0:1.29.0"
             },
             {
                 "name": "Positive active instantaneous power (P+)",
                 "value": "2.8",
                 "units": "kW",
-                "objectCode": "1-0: 1.7.0"
+                "objectCode": "1-0:1.7.0"
             },
             {
                 "name": "Meter reading total (A-)",
                 "value": "246.5",
                 "units": "kWh",
-                "objectCode": "1-0: 2.8.0"
+                "objectCode": "1-0:2.8.0"
             },
             {
                 "name": "Load profile 15' total (A-)",
                 "value": "0.8",
                 "units": "kWh",
-                "objectCode": "1-0: 2.29.0"
+                "objectCode": "1-0:2.29.0"
             },
             {
                 "name": "Negative active instantaneous power (P-)",
                 "value": "1.6",
                 "units": "kW",
-                "objectCode": "1-0: 2.7.0"
+                "objectCode": "1-0:2.7.0"
             }
         ]
     }
